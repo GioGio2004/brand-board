@@ -1,0 +1,8 @@
+node_modules/
+out/
+*.log
+.DS_Store
+# example folders keep only their configs and the site's own extra art; captures are regenerated
+examples/*/*.png
+examples/*/*.ico
+examples/*/info.json

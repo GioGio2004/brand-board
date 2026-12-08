@@ -1,0 +1,20 @@
+{
+ "url": "https://www.shemoqmedi.space/about",
+ "out": ".",
+ "downloads": [
+  { "name": "logo", "url": "https://www.shemoqmedi.space/brand/crow-clear-white.png" }
+ ],
+ "mark": { "png": "logo.png" },
+ "type": {
+  "gap": 26,
+  "glyphs": [
+   { "text": "Aa", "font": "Inter", "weight": 700, "size": 160, "color": "#f4f1ea", "spacing": "-0.05em" },
+   { "text": "123", "font": "Inter", "weight": 600, "size": 104, "color": "#ff4d00", "spacing": "-0.04em" }
+  ],
+  "lines": [
+   { "font": "Inter", "size": 20, "color": "#a8a39a", "html": "<span style='color:#f4f1ea'>Earned,</span> never bought." },
+   { "font": "Inter", "size": 20, "color": "#a8a39a", "html": "ABCDEFGHIJKLMNOPQRSTUVWXYZ" },
+   { "font": "Inter", "size": 20, "color": "#a8a39a", "html": "abcdefghijklmnopqrstuvwxyz 0123456789" }
+  ]
+ }
+}

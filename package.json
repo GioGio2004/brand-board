@@ -1,0 +1,19 @@
+{
+  "name": "brand-board",
+  "version": "1.0.0",
+  "description": "A Claude Code skill that turns any website into a 1920x1080 brand board: its logo, fonts, favicon, colours, mobile view and one signature visual, all taken from the site itself.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "probe": "node scripts/probe.js",
+    "components": "node scripts/components.js",
+    "compose": "node scripts/compose.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["claude-code", "claude-skill", "agent-skill", "brand", "design-system", "playwright", "screenshot", "brand-board"]
+}

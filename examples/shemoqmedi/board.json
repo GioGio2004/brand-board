@@ -1,0 +1,25 @@
+{
+ "output": "../../docs/example-shemoqmedi.jpg",
+ "images": {
+  "phone": "phone-0.png",
+  "mark": "mark.png",
+  "favicon": "icon-crow-192.png",
+  "type": "type.png",
+  "image": "site-of-the-day.svg"
+ },
+ "frame": "#0a0a0a",
+ "card": "#161616",
+ "chip": "#222222",
+ "muted": "#a8a39a",
+ "text": "#f4f1ea",
+ "panel": "#ff4d00",
+ "panelLabel": "#0a0a0a",
+ "phoneBody": "#0a0a0a",
+ "phoneBorder": "#2a2a2a",
+ "swatches": ["#0a0a0a", "#f4f1ea", "#ff4d00", "#a8a39a", "#ffffff"],
+ "swatchBorder": "#2a2a2a",
+ "markSize": 300,
+ "labels": { "logo": "Crow", "type": "Inter", "domain": "shemoqmedi.space", "faviconFormat": "PNG" },
+ "tabTitle": "Shemoqmedi · Website Awards",
+ "image": { "mode": "object", "title": "Site of the Day", "subtitle": "Award seal" }
+}
